@@ -12,7 +12,7 @@
     "use-pwa2": "0.2.1"
   },
   "devDependencies": {
-    "@lhci/cli": "0.16.1",
+    "@lhci/cli": "0.17.0",
     "@types/minimatch": "5.1.2",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
