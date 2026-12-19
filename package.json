@@ -14,7 +14,7 @@
   "devDependencies": {
     "@lhci/cli": "0.17.0",
     "@types/minimatch": "5.1.2",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "next-sitemap": "4.2.3",
     "typescript": "5.9.3"
